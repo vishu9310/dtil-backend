@@ -12,7 +12,7 @@ const talentController = {
     try {
         const { name, email, message, category, phone_number, address, resume } = req.body;
 
-        console.log("sdfgh",phone_number)
+        console.log("sdfgh",resume)
         let resumePath = null;
         if (req.file) {
             resumePath = req.file.filename; 
